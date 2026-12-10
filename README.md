@@ -2,7 +2,7 @@
 
 A simple Python script that uses the `psutil` library to read your laptop's hardware status and display it in a single line: battery percentage, power source, CPU usage, and RAM usage.
 
-![Battery Status](images/battery-status.png)
+
 
 ## Features
 
